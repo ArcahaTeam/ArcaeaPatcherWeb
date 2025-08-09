@@ -83,7 +83,7 @@
                     }
                 ]),
                 new Patcher("Arc-mobile", "5.5.6", [
-                {
+                    {
                         name: "允许读取特效语句",
                         tooltip: "开启时将可以读取camera,scenecontrol...",
                         patches: [
@@ -105,6 +105,10 @@
 
                             { offset: 0x628F20, off: [0x3F, 0x08, 0x00, 0x71], on: [0x3F, 0x50, 0x00, 0x71] },//LogicChart::Arc
                         ]
+                    },
+                    {
+                        name: "",
+                        patches: [{}]
                     }
                 ])
             ]);
